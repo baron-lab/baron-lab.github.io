@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://baron-lab.github.io/sitemap.xml
