@@ -1,0 +1,3 @@
+Mayuri received an undergraduate degree in electrical engineering from Western University where she developed an appreciation for biomedical engineering applications. She received her MSc in Medical Biophysics, where she developed and validated a new non-Cartesian MRI approach called "LOTUS". Her current work continues to advance non-Cartesian acquisitions for diffusion MRI.
+
+*PhD Student, Biomedical Engineering*

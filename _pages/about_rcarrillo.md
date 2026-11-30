@@ -1,0 +1,3 @@
+Dr. Ricardo Rios-Carrillo received his PhD in biomedical sciences in Mexico, where he also did a bachelor’s degree as a biomedical engineer and a master’s degree in computer science. His PhD project focused on applications of advanced diffusion MRI and machine learning techniques for different models of white matter degeneration. His current research focuses on the application of these technologies for the stratification of dementia in a clinical population. He is also working in the development and understanding of new diffusion MRI contrast mechanisms.
+
+*Postdoctoral Fellow, Robarts Research Institute*
